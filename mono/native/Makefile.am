@@ -157,7 +157,7 @@ common_cflags = \
 CFLAGS=
 CPPFLAGS=
 CXXFLAGS=
-LDFLAGS=
+LDFLAGS= -no-undefined -avoid-version
 CCASFLAGS=
 
 libmono_native_la_SOURCES = $(common_sources) $(platform_sources) platform-type.c
