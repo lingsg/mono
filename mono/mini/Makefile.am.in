@@ -99,7 +99,7 @@ else
 if HOST_ANDROID
 libmonoldflags= -avoid-version $(monoldflags)
 else
-libmonoldflags=$(monoldflags) -version-info 1:0:0
+libmonoldflags=$(monoldflags)
 endif
 endif
 
