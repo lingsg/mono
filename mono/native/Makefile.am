@@ -177,7 +177,7 @@ endif # !ENABLE_MSVC_ONLY
 CFLAGS=
 CPPFLAGS=
 CXXFLAGS=
-LDFLAGS=
+LDFLAGS= -no-undefined -avoid-version
 CCASFLAGS=
 
 if !ENABLE_MSVC_ONLY
